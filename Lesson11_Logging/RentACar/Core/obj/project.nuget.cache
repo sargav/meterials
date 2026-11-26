@@ -1,0 +1,65 @@
+{
+  "version": 2,
+  "dgSpecHash": "xeD1cfyl1GQ=",
+  "success": true,
+  "projectFilePath": "U:\\שנה ב\\חומר מהמורה\\Web API\\תרגילים מהשיעור\\Lesson11_Logging\\RentACar\\Core\\Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\automapper\\13.0.1\\automapper.13.0.1.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\fluentvalidation\\11.11.0\\fluentvalidation.11.11.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\fluentvalidation.aspnetcore\\11.3.1\\fluentvalidation.aspnetcore.11.3.1.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\11.11.0\\fluentvalidation.dependencyinjectionextensions.11.11.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\microsoft.entityframeworkcore\\5.0.0\\microsoft.entityframeworkcore.5.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\5.0.0\\microsoft.entityframeworkcore.abstractions.5.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\5.0.0\\microsoft.entityframeworkcore.analyzers.5.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\5.0.0\\microsoft.extensions.caching.abstractions.5.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\microsoft.extensions.caching.memory\\5.0.0\\microsoft.extensions.caching.memory.5.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\5.0.0\\microsoft.extensions.dependencyinjection.5.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\6.0.0\\microsoft.extensions.dependencyinjection.abstractions.6.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\microsoft.extensions.logging\\5.0.0\\microsoft.extensions.logging.5.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\5.0.0\\microsoft.extensions.logging.abstractions.5.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\microsoft.extensions.options\\6.0.0\\microsoft.extensions.options.6.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\microsoft.extensions.primitives\\6.0.0\\microsoft.extensions.primitives.6.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\system.collections.immutable\\5.0.0\\system.collections.immutable.5.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\system.componentmodel.annotations.5.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\system.diagnostics.diagnosticsource\\5.0.0\\system.diagnostics.diagnosticsource.5.0.0.nupkg.sha512",
+    "C:\\Users\\cs0548455703.SEMINARY\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'AutoMapper' 13.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh",
+      "projectPath": "U:\\שנה ב\\חומר מהמורה\\Web API\\תרגילים מהשיעור\\Lesson11_Logging\\RentACar\\Core\\Core.csproj",
+      "warningLevel": 1,
+      "filePath": "U:\\שנה ב\\חומר מהמורה\\Web API\\תרגילים מהשיעור\\Lesson11_Logging\\RentACar\\Core\\Core.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'AutoMapper' 13.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-gpwp-5797-mjff",
+      "projectPath": "U:\\שנה ב\\חומר מהמורה\\Web API\\תרגילים מהשיעור\\Lesson11_Logging\\RentACar\\Core\\Core.csproj",
+      "warningLevel": 1,
+      "filePath": "U:\\שנה ב\\חומר מהמורה\\Web API\\תרגילים מהשיעור\\Lesson11_Logging\\RentACar\\Core\\Core.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'AutoMapper' 13.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
+      "projectPath": "U:\\שנה ב\\חומר מהמורה\\Web API\\תרגילים מהשיעור\\Lesson11_Logging\\RentACar\\Core\\Core.csproj",
+      "warningLevel": 1,
+      "filePath": "U:\\שנה ב\\חומר מהמורה\\Web API\\תרגילים מהשיעור\\Lesson11_Logging\\RentACar\\Core\\Core.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\bin\Debug\net8.0\Core.deps.json
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\bin\Debug\net8.0\Core.dll
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\bin\Debug\net8.0\Core.pdb
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\obj\Debug\net8.0\Core.dll
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\obj\Debug\net8.0\refint\Core.dll
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\obj\Debug\net8.0\Core.pdb
+D:\Web API\תרגילי הדגמה לשיעורים\Connecting to DB\RentACar\Core\obj\Debug\net8.0\ref\Core.dll
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\bin\Debug\net8.0\Core.deps.json
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\bin\Debug\net8.0\Core.dll
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\bin\Debug\net8.0\Core.pdb
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\obj\Debug\net8.0\Core.dll
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\obj\Debug\net8.0\refint\Core.dll
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\obj\Debug\net8.0\Core.pdb
+D:\Web API\תרגילי הדגמה לשיעורים\Async\RentACar\Core\obj\Debug\net8.0\ref\Core.dll
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\bin\Debug\net8.0\Core.deps.json
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\bin\Debug\net8.0\Core.dll
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\bin\Debug\net8.0\Core.pdb
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.dll
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\refint\Core.dll
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.pdb
+D:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\ref\Core.dll
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\bin\Debug\net8.0\Core.deps.json
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\bin\Debug\net8.0\Core.dll
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\bin\Debug\net8.0\Core.pdb
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.dll
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\refint\Core.dll
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\Core.pdb
+E:\Web API\תרגילי הדגמה לשיעורים\Error Handling\RentACar\Core\obj\Debug\net8.0\ref\Core.dll
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\bin\Debug\net8.0\Core.deps.json
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\bin\Debug\net8.0\Core.dll
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\bin\Debug\net8.0\Core.pdb
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.dll
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\refint\Core.dll
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.pdb
+K:\שיף\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\ref\Core.dll
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\bin\Debug\net8.0\Core.deps.json
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\bin\Debug\net8.0\Core.dll
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\bin\Debug\net8.0\Core.pdb
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.dll
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\refint\Core.dll
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\Core.pdb
+N:\Web API\תרגילים פרונט 2\Logging\RentACar\Core\obj\Debug\net8.0\ref\Core.dll
