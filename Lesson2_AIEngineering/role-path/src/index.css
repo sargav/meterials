@@ -1,0 +1,30 @@
+:root {
+  --color-bg: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-text: #1d4ed8;
+  --color-muted: #3b82f6;
+  --color-primary: #4f46e5;
+  --color-primary-soft: #eef2ff;
+  --color-border: #d9dee8;
+  --radius: 10px;
+  --font: 'Segoe UI', 'Arial Hebrew', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--color-bg);
+  color: var(--color-text);
+  direction: rtl;
+  line-height: 1.5;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}

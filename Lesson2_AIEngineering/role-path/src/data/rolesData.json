@@ -1,0 +1,922 @@
+{
+  "roles": [
+    {
+      "id": "frontend",
+      "name": "מפתח/ת Frontend",
+      "topics": [
+        {
+          "id": "fe-react",
+          "title": "React מתקדם",
+          "icon": "⚛️",
+          "description": "העמקה ב-hooks, ביצועים וארכיטקטורת רכיבים.",
+          "links": [
+            {
+              "id": "fe-react-l1",
+              "title": "תיעוד React: Hooks",
+              "description": "מדריך רשמי ל-Hooks.",
+              "url": "https://react.dev/reference/react/hooks"
+            },
+            {
+              "id": "fe-react-l2",
+              "title": "חשיבה ב-React",
+              "description": "איך לפרק ממשק לרכיבים.",
+              "url": "https://react.dev/learn/thinking-in-react"
+            },
+            {
+              "id": "fe-react-l3",
+              "title": "You Might Not Need an Effect",
+              "description": "מתי לא להשתמש ב-useEffect.",
+              "url": "https://react.dev/learn/you-might-not-need-an-effect"
+            },
+            {
+              "id": "fe-react-l4",
+              "title": "React memo",
+              "description": "אופטימיזציית רינדור עם memo.",
+              "url": "https://react.dev/reference/react/memo"
+            }
+          ]
+        },
+        {
+          "id": "fe-ts",
+          "title": "TypeScript",
+          "icon": "🔷",
+          "description": "טיפוסים סטטיים לקוד יציב וקריא יותר.",
+          "links": [
+            {
+              "id": "fe-ts-l1",
+              "title": "TypeScript Handbook",
+              "description": "המדריך הרשמי.",
+              "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+            },
+            {
+              "id": "fe-ts-l2",
+              "title": "TypeScript for JS Programmers",
+              "description": "מעבר מ-JavaScript.",
+              "url": "https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html"
+            },
+            {
+              "id": "fe-ts-l3",
+              "title": "Generics",
+              "description": "טיפוסים גנריים.",
+              "url": "https://www.typescriptlang.org/docs/handbook/2/generics.html"
+            },
+            {
+              "id": "fe-ts-l4",
+              "title": "React + TypeScript",
+              "description": "שימוש משולב.",
+              "url": "https://react.dev/learn/typescript"
+            }
+          ]
+        },
+        {
+          "id": "fe-web-perf",
+          "title": "ביצועי Web ונגישות",
+          "icon": "♿",
+          "description": "אתר מהיר ונגיש לכולם.",
+          "links": [
+            {
+              "id": "fe-web-perf-l1",
+              "title": "web.dev Performance",
+              "description": "מדריכי ביצועים.",
+              "url": "https://web.dev/learn/performance"
+            },
+            {
+              "id": "fe-web-perf-l2",
+              "title": "Core Web Vitals",
+              "description": "מדדי חוויית משתמש.",
+              "url": "https://web.dev/articles/vitals"
+            },
+            {
+              "id": "fe-web-perf-l3",
+              "title": "MDN Accessibility",
+              "description": "יסודות נגישות.",
+              "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility"
+            },
+            {
+              "id": "fe-web-perf-l4",
+              "title": "WCAG Quick Reference",
+              "description": "הנחיות נגישות.",
+              "url": "https://www.w3.org/WAI/WCAG22/quickref/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "name": "מפתח/ת Backend",
+      "topics": [
+        {
+          "id": "be-node",
+          "title": "Node.js ו-API",
+          "icon": "🟢",
+          "description": "בניית שרתים ושירותי REST.",
+          "links": [
+            {
+              "id": "be-node-l1",
+              "title": "תיעוד Node.js",
+              "description": "מבוא רשמי.",
+              "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs"
+            },
+            {
+              "id": "be-node-l2",
+              "title": "Express",
+              "description": "מסגרת שרת פופולרית.",
+              "url": "https://expressjs.com/en/guide/routing.html"
+            },
+            {
+              "id": "be-node-l3",
+              "title": "MDN HTTP",
+              "description": "יסודות פרוטוקול HTTP.",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+            },
+            {
+              "id": "be-node-l4",
+              "title": "OpenAPI",
+              "description": "תיעוד API סטנדרטי.",
+              "url": "https://learn.openapis.org/"
+            }
+          ]
+        },
+        {
+          "id": "be-db",
+          "title": "מסדי נתונים",
+          "icon": "🗄️",
+          "description": "עיצוב סכמות, שאילתות ואינדקסים.",
+          "links": [
+            {
+              "id": "be-db-l1",
+              "title": "PostgreSQL Tutorial",
+              "description": "מדריך רשמי.",
+              "url": "https://www.postgresql.org/docs/current/tutorial.html"
+            },
+            {
+              "id": "be-db-l2",
+              "title": "Use The Index, Luke",
+              "description": "אינדקסים ב-SQL.",
+              "url": "https://use-the-index-luke.com/"
+            },
+            {
+              "id": "be-db-l3",
+              "title": "MongoDB Manual",
+              "description": "מסד NoSQL.",
+              "url": "https://www.mongodb.com/docs/manual/"
+            },
+            {
+              "id": "be-db-l4",
+              "title": "Redis Docs",
+              "description": "מטמון ומבני נתונים.",
+              "url": "https://redis.io/docs/latest/"
+            }
+          ]
+        },
+        {
+          "id": "be-security",
+          "title": "אבטחה",
+          "icon": "🔒",
+          "description": "הגנה על שירותים ונתוני משתמשים.",
+          "links": [
+            {
+              "id": "be-security-l1",
+              "title": "OWASP Top 10",
+              "description": "הסיכונים המובילים.",
+              "url": "https://owasp.org/www-project-top-ten/"
+            },
+            {
+              "id": "be-security-l2",
+              "title": "OWASP Cheat Sheets",
+              "description": "מדריכי אבטחה תמציתיים.",
+              "url": "https://cheatsheetseries.owasp.org/"
+            },
+            {
+              "id": "be-security-l3",
+              "title": "JWT Introduction",
+              "description": "אימות עם טוקנים.",
+              "url": "https://jwt.io/introduction"
+            },
+            {
+              "id": "be-security-l4",
+              "title": "MDN Web Security",
+              "description": "אבטחת Web.",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/Security"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fullstack",
+      "name": "מפתח/ת Full Stack",
+      "topics": [
+        {
+          "id": "fs-next",
+          "title": "Next.js",
+          "icon": "▲",
+          "description": "מסגרת Full Stack מבוססת React.",
+          "links": [
+            {
+              "id": "fs-next-l1",
+              "title": "Next.js Docs",
+              "description": "התיעוד הרשמי.",
+              "url": "https://nextjs.org/docs"
+            },
+            {
+              "id": "fs-next-l2",
+              "title": "Next.js Learn",
+              "description": "קורס אינטראקטיבי.",
+              "url": "https://nextjs.org/learn"
+            },
+            {
+              "id": "fs-next-l3",
+              "title": "Server Components",
+              "description": "רינדור בצד שרת.",
+              "url": "https://react.dev/reference/rsc/server-components"
+            },
+            {
+              "id": "fs-next-l4",
+              "title": "Route Handlers",
+              "description": "בניית API.",
+              "url": "https://nextjs.org/docs/app/building-your-application/routing/route-handlers"
+            }
+          ]
+        },
+        {
+          "id": "fs-arch",
+          "title": "ארכיטקטורה",
+          "icon": "🏗️",
+          "description": "חיבור בין Client, שרת ומסד נתונים.",
+          "links": [
+            {
+              "id": "fs-arch-l1",
+              "title": "MDN Server-side",
+              "description": "תכנות צד שרת.",
+              "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side"
+            },
+            {
+              "id": "fs-arch-l2",
+              "title": "Microservices",
+              "description": "סגנון ארכיטקטורה.",
+              "url": "https://microservices.io/"
+            },
+            {
+              "id": "fs-arch-l3",
+              "title": "The Twelve-Factor App",
+              "description": "עקרונות לאפליקציות ענן.",
+              "url": "https://12factor.net/"
+            },
+            {
+              "id": "fs-arch-l4",
+              "title": "System Design Primer",
+              "description": "תכנון מערכות.",
+              "url": "https://github.com/donnemartin/system-design-primer"
+            }
+          ]
+        },
+        {
+          "id": "fs-graphql",
+          "title": "GraphQL ו-API",
+          "icon": "🔗",
+          "description": "חלופות ל-REST.",
+          "links": [
+            {
+              "id": "fs-graphql-l1",
+              "title": "GraphQL Learn",
+              "description": "מבוא רשמי.",
+              "url": "https://graphql.org/learn/"
+            },
+            {
+              "id": "fs-graphql-l2",
+              "title": "Apollo Docs",
+              "description": "כלים ל-GraphQL.",
+              "url": "https://www.apollographql.com/docs"
+            },
+            {
+              "id": "fs-graphql-l3",
+              "title": "REST API Tutorial",
+              "description": "עקרונות REST.",
+              "url": "https://restfulapi.net/"
+            },
+            {
+              "id": "fs-graphql-l4",
+              "title": "tRPC",
+              "description": "API בטוח בטיפוסים.",
+              "url": "https://trpc.io/docs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devops",
+      "name": "מהנדס/ת DevOps",
+      "topics": [
+        {
+          "id": "do-docker",
+          "title": "Docker",
+          "icon": "🐳",
+          "description": "קונטיינרים ואריזת אפליקציות.",
+          "links": [
+            {
+              "id": "do-docker-l1",
+              "title": "Docker Get Started",
+              "description": "התחלה רשמית.",
+              "url": "https://docs.docker.com/get-started/"
+            },
+            {
+              "id": "do-docker-l2",
+              "title": "Dockerfile Reference",
+              "description": "כתיבת Dockerfile.",
+              "url": "https://docs.docker.com/reference/dockerfile/"
+            },
+            {
+              "id": "do-docker-l3",
+              "title": "Docker Compose",
+              "description": "ריבוי שירותים.",
+              "url": "https://docs.docker.com/compose/"
+            },
+            {
+              "id": "do-docker-l4",
+              "title": "Build Best Practices",
+              "description": "בניית אימג'ים יעילה.",
+              "url": "https://docs.docker.com/build/building/best-practices/"
+            }
+          ]
+        },
+        {
+          "id": "do-k8s",
+          "title": "Kubernetes",
+          "icon": "☸️",
+          "description": "תזמור קונטיינרים.",
+          "links": [
+            {
+              "id": "do-k8s-l1",
+              "title": "Kubernetes Basics",
+              "description": "מדריך בסיסי.",
+              "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/"
+            },
+            {
+              "id": "do-k8s-l2",
+              "title": "Concepts",
+              "description": "מושגי יסוד.",
+              "url": "https://kubernetes.io/docs/concepts/"
+            },
+            {
+              "id": "do-k8s-l3",
+              "title": "kubectl Cheat Sheet",
+              "description": "פקודות שימושיות.",
+              "url": "https://kubernetes.io/docs/reference/kubectl/quick-reference/"
+            },
+            {
+              "id": "do-k8s-l4",
+              "title": "Helm",
+              "description": "ניהול חבילות.",
+              "url": "https://helm.sh/docs/"
+            }
+          ]
+        },
+        {
+          "id": "do-cicd",
+          "title": "CI/CD ותשתית כקוד",
+          "icon": "🔄",
+          "description": "אוטומציה של בנייה ופריסה.",
+          "links": [
+            {
+              "id": "do-cicd-l1",
+              "title": "GitHub Actions",
+              "description": "תהליכי CI/CD.",
+              "url": "https://docs.github.com/en/actions"
+            },
+            {
+              "id": "do-cicd-l2",
+              "title": "Terraform Tutorials",
+              "description": "תשתית כקוד.",
+              "url": "https://developer.hashicorp.com/terraform/tutorials"
+            },
+            {
+              "id": "do-cicd-l3",
+              "title": "Prometheus Overview",
+              "description": "ניטור.",
+              "url": "https://prometheus.io/docs/introduction/overview/"
+            },
+            {
+              "id": "do-cicd-l4",
+              "title": "Google SRE Book",
+              "description": "הנדסת אמינות.",
+              "url": "https://sre.google/sre-book/table-of-contents/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "מהנדס/ת QA",
+      "topics": [
+        {
+          "id": "qa-e2e",
+          "title": "בדיקות E2E",
+          "icon": "🧪",
+          "description": "אוטומציה של בדיקות דפדפן.",
+          "links": [
+            {
+              "id": "qa-e2e-l1",
+              "title": "Playwright Intro",
+              "description": "התחלה עם Playwright.",
+              "url": "https://playwright.dev/docs/intro"
+            },
+            {
+              "id": "qa-e2e-l2",
+              "title": "Playwright Best Practices",
+              "description": "שיטות מומלצות.",
+              "url": "https://playwright.dev/docs/best-practices"
+            },
+            {
+              "id": "qa-e2e-l3",
+              "title": "Cypress Docs",
+              "description": "כלי E2E נוסף.",
+              "url": "https://docs.cypress.io/"
+            },
+            {
+              "id": "qa-e2e-l4",
+              "title": "Selenium Docs",
+              "description": "כלי קלאסי.",
+              "url": "https://www.selenium.dev/documentation/"
+            }
+          ]
+        },
+        {
+          "id": "qa-unit",
+          "title": "בדיקות יחידה ואינטגרציה",
+          "icon": "✅",
+          "description": "בדיקות ברמת הקוד.",
+          "links": [
+            {
+              "id": "qa-unit-l1",
+              "title": "Vitest Guide",
+              "description": "מריץ בדיקות מהיר.",
+              "url": "https://vitest.dev/guide/"
+            },
+            {
+              "id": "qa-unit-l2",
+              "title": "Jest Docs",
+              "description": "מסגרת בדיקות.",
+              "url": "https://jestjs.io/docs/getting-started"
+            },
+            {
+              "id": "qa-unit-l3",
+              "title": "Testing Library",
+              "description": "בדיקות רכיבים.",
+              "url": "https://testing-library.com/docs/"
+            },
+            {
+              "id": "qa-unit-l4",
+              "title": "Practical Test Pyramid",
+              "description": "אסטרטגיית בדיקות.",
+              "url": "https://martinfowler.com/articles/practical-test-pyramid.html"
+            }
+          ]
+        },
+        {
+          "id": "qa-perf",
+          "title": "בדיקות עומס ואיכות",
+          "icon": "📈",
+          "description": "ביצועים ואמינות.",
+          "links": [
+            {
+              "id": "qa-perf-l1",
+              "title": "k6 Docs",
+              "description": "בדיקות עומס.",
+              "url": "https://grafana.com/docs/k6/latest/"
+            },
+            {
+              "id": "qa-perf-l2",
+              "title": "JMeter",
+              "description": "כלי עומס.",
+              "url": "https://jmeter.apache.org/usermanual/index.html"
+            },
+            {
+              "id": "qa-perf-l3",
+              "title": "Postman Learning",
+              "description": "בדיקות API.",
+              "url": "https://learning.postman.com/docs/"
+            },
+            {
+              "id": "qa-perf-l4",
+              "title": "ISTQB",
+              "description": "הסמכת בדיקות תוכנה.",
+              "url": "https://www.istqb.org/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-eng",
+      "name": "מהנדס/ת Data",
+      "topics": [
+        {
+          "id": "de-sql",
+          "title": "SQL מתקדם",
+          "icon": "📊",
+          "description": "שאילתות מורכבות ואופטימיזציה.",
+          "links": [
+            {
+              "id": "de-sql-l1",
+              "title": "PostgreSQL Window Functions",
+              "description": "פונקציות חלון.",
+              "url": "https://www.postgresql.org/docs/current/tutorial-window.html"
+            },
+            {
+              "id": "de-sql-l2",
+              "title": "Mode SQL Tutorial",
+              "description": "מדריך SQL.",
+              "url": "https://mode.com/sql-tutorial/"
+            },
+            {
+              "id": "de-sql-l3",
+              "title": "SQLBolt",
+              "description": "תרגול אינטראקטיבי.",
+              "url": "https://sqlbolt.com/"
+            },
+            {
+              "id": "de-sql-l4",
+              "title": "Use The Index, Luke",
+              "description": "אינדקסים.",
+              "url": "https://use-the-index-luke.com/"
+            }
+          ]
+        },
+        {
+          "id": "de-pipelines",
+          "title": "תהליכי נתונים",
+          "icon": "🚰",
+          "description": "Pipelines וניהול זרימות.",
+          "links": [
+            {
+              "id": "de-pipelines-l1",
+              "title": "Apache Airflow",
+              "description": "תזמור workflows.",
+              "url": "https://airflow.apache.org/docs/"
+            },
+            {
+              "id": "de-pipelines-l2",
+              "title": "dbt Docs",
+              "description": "טרנספורמציות נתונים.",
+              "url": "https://docs.getdbt.com/"
+            },
+            {
+              "id": "de-pipelines-l3",
+              "title": "Apache Kafka",
+              "description": "סטרימינג.",
+              "url": "https://kafka.apache.org/documentation/"
+            },
+            {
+              "id": "de-pipelines-l4",
+              "title": "Apache Spark",
+              "description": "עיבוד מבוזר.",
+              "url": "https://spark.apache.org/docs/latest/"
+            }
+          ]
+        },
+        {
+          "id": "de-python",
+          "title": "Python לנתונים",
+          "icon": "🐍",
+          "description": "עיבוד וניתוח נתונים.",
+          "links": [
+            {
+              "id": "de-python-l1",
+              "title": "pandas Docs",
+              "description": "ניתוח נתונים.",
+              "url": "https://pandas.pydata.org/docs/"
+            },
+            {
+              "id": "de-python-l2",
+              "title": "NumPy Docs",
+              "description": "חישוב מספרי.",
+              "url": "https://numpy.org/doc/stable/"
+            },
+            {
+              "id": "de-python-l3",
+              "title": "Python Tutorial",
+              "description": "המדריך הרשמי.",
+              "url": "https://docs.python.org/3/tutorial/"
+            },
+            {
+              "id": "de-python-l4",
+              "title": "Polars",
+              "description": "ספרייה מהירה.",
+              "url": "https://docs.pola.rs/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-ml",
+      "name": "מהנדס/ת AI/ML",
+      "topics": [
+        {
+          "id": "ml-dl",
+          "title": "Deep Learning",
+          "icon": "🧠",
+          "description": "רשתות נוירונים עם PyTorch.",
+          "links": [
+            {
+              "id": "ml-dl-l1",
+              "title": "PyTorch Tutorials",
+              "description": "מדריכים רשמיים.",
+              "url": "https://pytorch.org/tutorials/"
+            },
+            {
+              "id": "ml-dl-l2",
+              "title": "Learn the Basics",
+              "description": "יסודות PyTorch.",
+              "url": "https://pytorch.org/tutorials/beginner/basics/intro.html"
+            },
+            {
+              "id": "ml-dl-l3",
+              "title": "TensorFlow Guide",
+              "description": "מסגרת חלופית.",
+              "url": "https://www.tensorflow.org/guide"
+            },
+            {
+              "id": "ml-dl-l4",
+              "title": "fast.ai",
+              "description": "קורס מעשי.",
+              "url": "https://course.fast.ai/"
+            }
+          ]
+        },
+        {
+          "id": "ml-llm",
+          "title": "מודלי שפה ו-LLM",
+          "icon": "💬",
+          "description": "בניית יישומים עם LLM.",
+          "links": [
+            {
+              "id": "ml-llm-l1",
+              "title": "Hugging Face LLM Course",
+              "description": "קורס מודלי שפה.",
+              "url": "https://huggingface.co/learn/llm-course"
+            },
+            {
+              "id": "ml-llm-l2",
+              "title": "Claude Docs",
+              "description": "תיעוד Claude API.",
+              "url": "https://docs.claude.com/"
+            },
+            {
+              "id": "ml-llm-l3",
+              "title": "Prompt Engineering",
+              "description": "הנדסת פרומפטים.",
+              "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview"
+            },
+            {
+              "id": "ml-llm-l4",
+              "title": "Transformers Docs",
+              "description": "ספריית Transformers.",
+              "url": "https://huggingface.co/docs/transformers/"
+            }
+          ]
+        },
+        {
+          "id": "ml-ops",
+          "title": "MLOps ולמידת מכונה",
+          "icon": "⚙️",
+          "description": "פריסה, ניטור ולמידה קלאסית.",
+          "links": [
+            {
+              "id": "ml-ops-l1",
+              "title": "MLflow Docs",
+              "description": "ניהול ניסויים.",
+              "url": "https://mlflow.org/docs/latest/"
+            },
+            {
+              "id": "ml-ops-l2",
+              "title": "scikit-learn",
+              "description": "למידת מכונה קלאסית.",
+              "url": "https://scikit-learn.org/stable/user_guide.html"
+            },
+            {
+              "id": "ml-ops-l3",
+              "title": "Google ML Crash Course",
+              "description": "קורס מבוא.",
+              "url": "https://developers.google.com/machine-learning/crash-course"
+            },
+            {
+              "id": "ml-ops-l4",
+              "title": "Kubeflow",
+              "description": "ML על Kubernetes.",
+              "url": "https://www.kubeflow.org/docs/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "name": "מפתח/ת Mobile",
+      "topics": [
+        {
+          "id": "mo-android",
+          "title": "Android",
+          "icon": "🤖",
+          "description": "פיתוח עם Kotlin.",
+          "links": [
+            {
+              "id": "mo-android-l1",
+              "title": "Android Developers",
+              "description": "תיעוד רשמי.",
+              "url": "https://developer.android.com/"
+            },
+            {
+              "id": "mo-android-l2",
+              "title": "Jetpack Compose",
+              "description": "UI דקלרטיבי.",
+              "url": "https://developer.android.com/compose"
+            },
+            {
+              "id": "mo-android-l3",
+              "title": "Kotlin Docs",
+              "description": "שפת Kotlin.",
+              "url": "https://kotlinlang.org/docs/home.html"
+            },
+            {
+              "id": "mo-android-l4",
+              "title": "App Architecture",
+              "description": "ארכיטקטורה.",
+              "url": "https://developer.android.com/topic/architecture"
+            }
+          ]
+        },
+        {
+          "id": "mo-ios",
+          "title": "iOS",
+          "icon": "📱",
+          "description": "פיתוח עם Swift.",
+          "links": [
+            {
+              "id": "mo-ios-l1",
+              "title": "Swift Documentation",
+              "description": "שפת Swift.",
+              "url": "https://www.swift.org/documentation/"
+            },
+            {
+              "id": "mo-ios-l2",
+              "title": "SwiftUI Tutorials",
+              "description": "UI ב-SwiftUI.",
+              "url": "https://developer.apple.com/tutorials/swiftui"
+            },
+            {
+              "id": "mo-ios-l3",
+              "title": "Apple Developer Docs",
+              "description": "תיעוד רשמי.",
+              "url": "https://developer.apple.com/documentation/"
+            },
+            {
+              "id": "mo-ios-l4",
+              "title": "Human Interface Guidelines",
+              "description": "הנחיות עיצוב.",
+              "url": "https://developer.apple.com/design/human-interface-guidelines/"
+            }
+          ]
+        },
+        {
+          "id": "mo-cross",
+          "title": "Cross-Platform",
+          "icon": "🔀",
+          "description": "אפליקציה אחת לשתי פלטפורמות.",
+          "links": [
+            {
+              "id": "mo-cross-l1",
+              "title": "React Native",
+              "description": "תיעוד רשמי.",
+              "url": "https://reactnative.dev/docs/getting-started"
+            },
+            {
+              "id": "mo-cross-l2",
+              "title": "Expo Docs",
+              "description": "כלי פיתוח.",
+              "url": "https://docs.expo.dev/"
+            },
+            {
+              "id": "mo-cross-l3",
+              "title": "Flutter Docs",
+              "description": "מסגרת של Google.",
+              "url": "https://docs.flutter.dev/"
+            },
+            {
+              "id": "mo-cross-l4",
+              "title": "Dart Language",
+              "description": "שפת Dart.",
+              "url": "https://dart.dev/language"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "team-lead",
+      "name": "ראש/ת צוות",
+      "topics": [
+        {
+          "id": "tl-lead",
+          "title": "מנהיגות וניהול צוות",
+          "icon": "👥",
+          "description": "בניית צוות חזק.",
+          "links": [
+            {
+              "id": "tl-lead-l1",
+              "title": "Google re:Work",
+              "description": "ניהול צוותים.",
+              "url": "https://rework.withgoogle.com/"
+            },
+            {
+              "id": "tl-lead-l2",
+              "title": "Manager Tools",
+              "description": "הנחיות למנהלים.",
+              "url": "https://www.manager-tools.com/"
+            },
+            {
+              "id": "tl-lead-l3",
+              "title": "Radical Candor",
+              "description": "משוב ישיר.",
+              "url": "https://www.radicalcandor.com/"
+            },
+            {
+              "id": "tl-lead-l4",
+              "title": "Management 3.0",
+              "description": "מנהיגות אג'ילית.",
+              "url": "https://management30.com/"
+            }
+          ]
+        },
+        {
+          "id": "tl-agile",
+          "title": "Agile ותהליכים",
+          "icon": "🗓️",
+          "description": "עבודה בשיטות אג'יל.",
+          "links": [
+            {
+              "id": "tl-agile-l1",
+              "title": "Scrum Guide",
+              "description": "המדריך הרשמי.",
+              "url": "https://scrumguides.org/"
+            },
+            {
+              "id": "tl-agile-l2",
+              "title": "Agile Manifesto",
+              "description": "עקרונות יסוד.",
+              "url": "https://agilemanifesto.org/"
+            },
+            {
+              "id": "tl-agile-l3",
+              "title": "Atlassian Agile",
+              "description": "מדריכים.",
+              "url": "https://www.atlassian.com/agile"
+            },
+            {
+              "id": "tl-agile-l4",
+              "title": "Kanban Guide",
+              "description": "שיטת Kanban.",
+              "url": "https://kanban.university/kanban-guide/"
+            }
+          ]
+        },
+        {
+          "id": "tl-arch",
+          "title": "החלטות טכנולוגיות",
+          "icon": "🧭",
+          "description": "ארכיטקטורה ותכנון.",
+          "links": [
+            {
+              "id": "tl-arch-l1",
+              "title": "Architecture Decision Records",
+              "description": "תיעוד החלטות.",
+              "url": "https://adr.github.io/"
+            },
+            {
+              "id": "tl-arch-l2",
+              "title": "DORA",
+              "description": "מדדי ביצוע צוות.",
+              "url": "https://dora.dev/"
+            },
+            {
+              "id": "tl-arch-l3",
+              "title": "Martin Fowler Blog",
+              "description": "ארכיטקטורה ותהליכים.",
+              "url": "https://martinfowler.com/"
+            },
+            {
+              "id": "tl-arch-l4",
+              "title": "The Pragmatic Engineer",
+              "description": "תובנות הנדסה וניהול.",
+              "url": "https://blog.pragmaticengineer.com/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
