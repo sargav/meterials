@@ -1,0 +1,5 @@
+https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html#getting-started-install-instructions
+
+
+power shell
+ irm https://awscli.amazonaws.com/v2/install.ps1 | iex
