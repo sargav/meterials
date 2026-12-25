@@ -1,0 +1,5 @@
+1) Copy ML5785_exam and data folder locally to  you folder named   Name_Surname_TZ (e.g. Lea_Cohen_1234567)
+2) Please use provided notebook with tasks and fill where needed code and explanations
+3) Read carefully all the tasks, double check your answers 
+4) Please submit your  exam folder Name_Surname_TZ  to submission folder in 2 hours exactly 
+Good Luck!
